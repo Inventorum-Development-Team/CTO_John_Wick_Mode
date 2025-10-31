@@ -1,0 +1,31 @@
+﻿extraSounds:
+  - type: BATTLE.CAT
+    files:
+
+      133: Resources/BallisticWeapons/Sounds/g18reload.ogg
+      134: Resources/BallisticWeapons/Sounds/g18shoot.ogg
+
+
+      301: Resources/BallisticWeapons/Sounds/BallisticHitSound0.ogg
+      302: Resources/BallisticWeapons/Sounds/BallisticHitSound1.ogg
+      303: Resources/BallisticWeapons/Sounds/BallisticHitSound2.ogg
+      304: Resources/BallisticWeapons/Sounds/BallisticHitSound3.ogg
+      305: Resources/BallisticWeapons/Sounds/BallisticHitSound4.ogg
+      306: Resources/BallisticWeapons/Sounds/BallisticHitSound5.ogg
+      307: Resources/BallisticWeapons/Sounds/BallisticHitSound6.ogg
+      308: Resources/BallisticWeapons/Sounds/BallisticHitSound7.ogg
+      309: Resources/BallisticWeapons/Sounds/BallisticHitSound8.ogg
+      310: Resources/BallisticWeapons/Sounds/BallisticHitSound9.ogg
+      311: Resources/BallisticWeapons/Sounds/BallisticHitSound10.ogg
+      312: Resources/BallisticWeapons/Sounds/BallisticHitSound11.ogg
+      313: Resources/BallisticWeapons/Sounds/BallisticHitSound12.ogg
+      314: Resources/BallisticWeapons/Sounds/BallisticHitSound13.ogg
+      315: Resources/BallisticWeapons/Sounds/BallisticHitSound14.ogg
+      316: Resources/BallisticWeapons/Sounds/BallisticHitSound15.ogg
+      317: Resources/BallisticWeapons/Sounds/BallisticHitSound16.ogg
+      318: Resources/BallisticWeapons/Sounds/BallisticHitSound17.ogg
+      319: Resources/BallisticWeapons/Sounds/BallisticHitSound18.ogg
+
+      350: Resources/BallisticWeapons/Sounds/Blunt_hit1.wav
+      351: Resources/BallisticWeapons/Sounds/Blunt_hit2.wav
+      352: Resources/BallisticWeapons/Sounds/Blunt_hit3.wav

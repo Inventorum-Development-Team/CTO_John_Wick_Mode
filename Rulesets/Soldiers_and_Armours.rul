@@ -1,0 +1,126 @@
+soldiers:
+  - delete: STR_SOLDIER
+  - type: STR_JOHN_WICK_SOLDIER
+    requires:
+      - STR_UNOBTAINABLE
+    costBuy: 200000
+    costSalary: 400000
+    transferTime: 24
+    allowPromotion: false
+    showTypeInInventory: true
+    minStats:
+      tu: 90
+      stamina: 80
+      health: 60
+      bravery: 100
+      reactions: 80
+      firing: 100
+      throwing: 60
+      strength: 55
+      psiStrength: 10
+      psiSkill: 10
+      melee: 100
+    maxStats:
+      tu: 90
+      stamina: 80
+      health: 60
+      bravery: 100
+      reactions: 80
+      firing: 100
+      throwing: 60
+      strength: 55
+      psiStrength: 10
+      psiSkill: 10
+      melee: 100
+    statCaps:
+      tu: 120
+      stamina: 120
+      health: 60
+      bravery: 100
+      reactions: 120
+      firing: 120
+      throwing: 80
+      strength: 120
+      psiStrength: 75
+      psiSkill: 100
+      melee: 120
+    armor: STR_BULLETPROOF_SUIT
+    standHeight: 22
+    kneelHeight: 14
+    rankSprite: 810
+    rankBattleSprite: 810
+    rankStrings:
+      - STR_RANK_BABA_YAGA
+    value: 300
+    femaleFrequency: 0
+    specialWeapon: STR_SHOUT
+    soldierNames:
+      - JohnWickName/
+
+armors:
+  - delete: STR_NONE_UC
+  - delete: STR_PERSONAL_ARMOR_UC
+  - delete: STR_POWER_SUIT_UC
+  - delete: STR_FLYING_SUIT_UC
+
+  - &STR_HEAVY_VEST
+    type: STR_HEAVY_VEST
+    corpseBattle:
+      - STR_CORPSE_DEFAULT
+    frontArmor: 40
+    sideArmor: 20
+    rearArmor: 40
+    underArmor: 4
+    loftempsSet: [ 3 ]
+
+  - type: STR_BULLETPROOF_SUIT
+    spriteSheet: JOHN_WICK_SPRITESHEET.PCK
+    spriteInv: JOHN_WICK_INV.SPK
+    storeItem: STR_NONE
+    corpseBattle:
+      - STR_CORPSE_JOHN_WICK
+    loftempsSet: [ 3 ]
+    refNode: *STR_HEAVY_VEST
+    personalLight: 0
+    builtInWeapons:
+      - STR_NO_BACKPACK
+    units:
+      - STR_JOHN_WICK_SOLDIER
+
+items:
+
+  - type: STR_CORPSE_JOHN_WICK
+    name: STR_CORPSE
+    battleType: 11
+    weight: 24
+    bigSprite: 3010
+    floorSprite: 3010
+    invWidth: 2
+    invHeight: 3
+    armor: 30
+    recover: false
+    
+extraSprites:
+
+########################################
+############# JOHN WICK #################
+######################################
+
+  - type: JOHN_WICK_SPRITESHEET.PCK
+    width: 512
+    height: 720
+    subX: 32
+    subY: 40
+    files:
+      0: Resources/SoldiersAndArmors/JohnWick/JOHN_WICK_SPRITESHEET.png
+  - type: BIGOBS.PCK
+    files:
+      3010: Resources/SoldiersAndArmors/JohnWick/JOHN_WICK_CORPSE_BIGOB.png
+  - type: FLOOROB.PCK
+    files:
+      3010: Resources/SoldiersAndArmors/JohnWick/JOHN_WICK_CORPSE_FLOOROB.png
+
+  - type: JOHN_WICK_INV.SPK
+    singleImage: true
+    files:
+      0: Resources/SoldiersAndArmors/JohnWick/INV/JOHN_WICK_INVENTORY2.png

@@ -1,0 +1,8 @@
+items:
+  - type: STR_CROTALUS_PISTOL_MAG #ignoreDuplicate
+    tags:
+     AmmoNo: 1
+
+  - type: STR_CROTALUS_PISTOL #ignoreDuplicate
+    tags:
+     AmmoReSprite: 1

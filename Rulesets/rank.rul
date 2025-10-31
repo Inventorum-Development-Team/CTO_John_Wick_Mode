@@ -1,0 +1,7 @@
+extraSprites:
+  - type: BASEBITS.PCK
+    files:
+      810: Resources/SoldiersAndArmors/RankSprites/Basebits/Rank_BabaYaga.png
+  - type: SMOKE.PCK
+    files:
+      810: Resources/SoldiersAndArmors/RankSprites/Battlescape/Rank_BabaYaga.png

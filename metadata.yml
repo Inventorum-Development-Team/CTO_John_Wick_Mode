@@ -1,0 +1,8 @@
+name: "CTO - John Wick Mod(e)"
+version: "1.1"
+author: "efrenespartano & Hans Woofington"
+description: "Submod for CTO, adds Baba Yaga to the game"
+id: cto_johnwick_submod
+master: CTO
+reservedSpace: 5
+requiredExtendedVersion: "7.11"

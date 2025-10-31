@@ -1,0 +1,25 @@
+ufopaedia:
+
+  - id: STR_CROTALUS_PISTOL
+    type_id: 4
+    text: STR_CROTALUS_PISTOL_UFOPEDIA
+    section: STR_PISTOLS
+    listOrder: 209
+
+  - id: STR_CROTALUS_PISTOL_MAG
+    type_id: 4
+    text: STR_CROTALUS_PISTOL_MAG_UFOPEDIA
+    section: STR_AMMO
+    listOrder: 1007
+
+  - id: STR_PENCIL
+    type_id: 4
+    text: STR_PENCIL_UFOPEDIA
+    section: STR_EQUIPMENT
+    listOrder: 1098
+
+  - id: STR_BULLETPROOF_SUIT
+    type_id: 5
+    text: STR_BULLETPROOF_SUIT_UFOPEDIA
+    section: STR_ARMORS
+    listOrder: 1199

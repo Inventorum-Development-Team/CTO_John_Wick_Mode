@@ -1,0 +1,63 @@
+
+extraStrings:
+  - type: en-US
+    strings:
+
+      STR_JOHN_WICK_SOLDIER: "John Wick"
+      STR_JOHN_WICK_EVENT: "'Baba Yaga' has come to our base"
+      STR_JOHN_WICK_EVENT_DESCRIPTION: "A mysterious stranger has appeared in our HQ to join our cause. He didn't stated the exact reason of his addition to our ranks, other than a simple 'Yeah' in a deep voice. Anyways, new volunteers are always welcome, specially now we are undermanned."
+
+      STR_PENCIL: "Pencil"
+      STR_PENCIL_UFOPEDIA: "The pencil is stronger than the sword, specially if used as a makeshift melee weapon. Be careful with the pointy end."
+
+      STR_CROTALUS_PISTOL: "Crotalus Pistol"
+      STR_CROTALUS_PISTOL_MAG: "Crotalus 9mm Mag (x21)"
+      STR_CROTALUS_PISTOL_UFOPEDIA: "Nine-millimeter pistol. Twenty-one round capacity magazine with a built-in compensator for virtually no muzzle flip. Fiber-optic front sight, ambidextrous safeties, flared magwell for faster reloads, two-pound extreme trigger."
+      STR_CROTALUS_PISTOL_MAG_UFOPEDIA: "Custom built magazines for the Crotalus, its lightweight allows a quicky reload. The modified 9mm Parabellum rounds used by this gun have 50% increased armor penetration."
+
+      STR_RANK_BABA_YAGA: "Baba Yaga"
+      
+      STR_BULLETPROOF_SUIT: "Bulletproof Suit"
+      STR_BULLETPROOF_SUIT_UFOPEDIA: "Besides the fact you'll look elegant in this Level 3-A suit made with reinforced kevlar fabric, you can stop several low caliber rounds with ease wearing this formal three-piece attire. Head protection? What's that?"
+
+  - type: es-419
+    strings:
+
+      STR_JOHN_WICK_SOLDIER: "John Wick"
+      STR_JOHN_WICK_EVENT: "'Baba Yaga' ha llegado a nuestra base"
+      STR_JOHN_WICK_EVENT_DESCRIPTION: "Un misterioso extraño ha aparecido en nuestro cuartel general para unirse a nuestra causa. No ha indicado el motivo exacto de su incorporación a nuestras filas, más allá de un simple 'Yeah' con voz profunda. De todos modos, los nuevos voluntarios siempre son bienvenidos, especialmente ahora que estamos escasos de personal."
+
+      STR_PENCIL: "Lápiz"
+      STR_PENCIL_UFOPEDIA: "El lápiz es más fuerte que la espada, especialmente si se usa como arma cuerpo a cuerpo improvisada. Ten cuidado con la punta puntiaguda."
+
+      STR_CROTALUS_PISTOL: "Pistola Crotalus"
+      STR_CROTALUS_PISTOL_MAG: "Cargador Crotalus de 9mm (x21)"
+      STR_CROTALUS_PISTOL_UFOPEDIA: "Pistola de nueve milímetros. Cargador con capacidad para veintiún cartuchos con un compensador incorporado para que el cañón no se mueva ni un poco. Mira frontal de fibra óptica, seguros ambidiestros, cargador ensanchado para recargas más rápidas, gatillo extremo de dos libras."
+
+      STR_CROTALUS_PISTOL_MAG_UFOPEDIA: "Cargadores hechos a medida para la Crotalus, su peso ligero permite una recarga rápida. Los cartuchos Parabellum de 9mm modificados que utiliza esta pistola tienen un 50 % más de penetración de blindaje."
+
+      STR_RANK_BABA_YAGA: "Baba Yaga"
+
+      STR_BULLETPROOF_SUIT: "Traje a prueba de balas"
+      STR_BULLETPROOF_SUIT_UFOPEDIA: "Además de que lucirás elegante con este traje de nivel 3-A hecho con tela de kevlar reforzada, puedes detener varias balas de bajo calibre con facilidad usando este atuendo formal de tres piezas. ¿Protección para la cabeza? ¿Qué es eso?"
+
+  - type: es-ES
+    strings:
+
+      STR_JOHN_WICK_SOLDIER: "John Wick"
+      STR_JOHN_WICK_EVENT: "'Baba Yaga' ha llegado a nuestra base"
+      STR_JOHN_WICK_EVENT_DESCRIPTION: "Un misterioso extraño ha aparecido en nuestro cuartel general para unirse a nuestra causa. No ha indicado el motivo exacto de su incorporación a nuestras filas, más allá de un simple 'Yeah' con voz profunda. De todos modos, los nuevos voluntarios siempre son bienvenidos, especialmente ahora que estamos escasos de personal."
+
+      STR_PENCIL: "Lápiz"
+      STR_PENCIL_UFOPEDIA: "El lápiz es más fuerte que la espada, especialmente si se usa como arma cuerpo a cuerpo improvisada. Ten cuidado con la punta puntiaguda."
+
+      STR_CROTALUS_PISTOL: "Pistola Crotalus"
+      STR_CROTALUS_PISTOL_MAG: "Cargador Crotalus de 9mm (x21)"
+      STR_CROTALUS_PISTOL_UFOPEDIA: "Pistola de nueve milímetros. Cargador con capacidad para veintiún cartuchos con un compensador incorporado para que el cañón no se mueva ni un poco. Mira frontal de fibra óptica, seguros ambidiestros, cargador ensanchado para recargas más rápidas, gatillo extremo de dos libras."
+
+      STR_CROTALUS_PISTOL_MAG_UFOPEDIA: "Cargadores hechos a medida para la Crotalus, su peso ligero permite una recarga rápida. Los cartuchos Parabellum de 9mm modificados que utiliza esta pistola tienen un 50 % más de penetración de blindaje."
+
+      STR_RANK_BABA_YAGA: "Baba Yaga"
+
+      STR_BULLETPROOF_SUIT: "Traje a prueba de balas"
+      STR_BULLETPROOF_SUIT_UFOPEDIA: "Además de que lucirás elegante con este traje de nivel 3-A hecho con tela de kevlar reforzada, puedes detener varias balas de bajo calibre con facilidad usando este atuendo formal de tres piezas. ¿Protección para la cabeza? ¿Qué es eso?"      
